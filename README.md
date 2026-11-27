@@ -8,6 +8,8 @@ Repositório de módulos Terraform reutilizáveis para Azure.
 |--------|-----------|
 | [resource-group](modules/resource-group) | Azure Resource Group |
 | [storage-account](modules/storage-account) | Azure Storage Account + containers privados |
+| [virtual-machine](modules/virtual-machine) | VM Linux em subnet existente, sem IP público, acesso por chave SSH |
+| [managed-disk](modules/managed-disk) | Disco gerenciado, com anexo opcional a uma VM existente |
 
 ## Como consumir
 
