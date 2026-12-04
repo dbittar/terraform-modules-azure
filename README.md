@@ -10,6 +10,10 @@ Repositório de módulos Terraform reutilizáveis para Azure.
 | [storage-account](modules/storage-account) | Azure Storage Account + containers privados |
 | [virtual-machine](modules/virtual-machine) | VM Linux em subnet existente, sem IP público, acesso por chave SSH |
 | [managed-disk](modules/managed-disk) | Disco gerenciado, com anexo opcional a uma VM existente |
+| [storage-container](modules/storage-container) | Container privado em uma Storage Account existente |
+| [virtual-network](modules/virtual-network) | Virtual Network |
+| [subnet](modules/subnet) | Subnet em uma VNet existente |
+| [storage-network-rules](modules/storage-network-rules) | Firewall de uma Storage Account existente |
 
 ## Como consumir
 
