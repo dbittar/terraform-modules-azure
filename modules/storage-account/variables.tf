@@ -39,7 +39,7 @@ variable "account_kind" {
 variable "public_network_access_enabled" {
   description = "Permite acesso pela rede pública."
   type        = bool
-  default     = true
+  default     = false
 }
 
 variable "versioning_enabled" {
